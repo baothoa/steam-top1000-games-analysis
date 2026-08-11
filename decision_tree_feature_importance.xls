@@ -1,0 +1,16 @@
+Feature,Importance
+numeric__Price_USD,0.6904124518658612
+numeric__log_reviews,0.3095875481341389
+numeric__log_peak_players,0.0
+numeric__release_year,0.0
+numeric__is_free,0.0
+categorical__Primary_Genre_Action,0.0
+categorical__Primary_Genre_Adventure,0.0
+categorical__Primary_Genre_Casual,0.0
+categorical__Primary_Genre_Indie,0.0
+categorical__Primary_Genre_Massively Multiplayer,0.0
+categorical__Primary_Genre_RPG,0.0
+categorical__Primary_Genre_Racing,0.0
+categorical__Primary_Genre_Simulation,0.0
+categorical__Primary_Genre_Sports,0.0
+categorical__Primary_Genre_Strategy,0.0
